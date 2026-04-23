@@ -1,0 +1,78 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    position: relative;
+    height: 600px;
+    width: 600px;
+    margin: 50px auto;
+}
+
+
+.box{
+    width: 250px;
+    height: 250px;
+    position: absolute;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    color: black;
+    transition: 0.5s;
+}
+
+.blue{background-color: aqua; top: 0; left: 0;}
+.green{background-color: rgb(82, 241, 82); top: 0; right: 0;}
+.yellow{background-color: #f1f133; bottom: 0; right: 0;}
+.red{background-color: rgb(216, 45, 45); bottom: 0; left: 0;}
+
+
+@keyframes moveBlue {
+    0%{transform: translate(0,0);}
+    25%{transform: translate(350px,0);}
+    50%{transform: translate(350px,350px);}
+    75%{transform: translate(0,350px);}
+    100%{transform: translate(0,0);}
+}
+
+
+@keyframes moveGreen {
+    0%{transform: translate(0,0);}
+    25%{transform: translate(0,350px);}
+    50%{transform: translate(-350px,350px);}
+    75%{transform: translate(-350px,0);}
+    100%{transform: translate(0,0);}
+}
+
+@keyframes moveYellow {
+    0%{transform: translate(0,0);}
+    25%{transform: translate(-350px,0);}
+    50%{transform: translate(-350px,-350px);}
+    75%{transform: translate(0,-350px);}
+    100%{transform: translate(0,0);}
+}
+
+@keyframes moveRed {
+    0%{transform: translate(0,0);}
+    25%{transform: translate(0,-350px);}
+    50%{transform: translate(350px,-350px);}
+    75%{transform: translate(350px,0);}
+    100%{transform: translate(0,0);}
+}
+
+.blue{animation: moveBlue 4s linear infinite;}
+.green{animation: moveGreen 4s linear infinite;}
+.yellow{animation: moveYellow 4s linear infinite;}
+.red{animation: moveRed 4s linear infinite;}
+
+
+
+
+
+
+
+
